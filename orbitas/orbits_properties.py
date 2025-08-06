@@ -48,7 +48,7 @@ class OrbitsProperties:
                     # Apply mask to last axis
                     masked_value = value[..., keep_mask]
                     setattr(masked_orbit, attr, masked_value)
-            elif isinstance(value, np.ndarray) and value.shape and value.shape[-1] == len(satnames):
+            elif isinstance(value, np.ndarray) and value.shape and value.shape[-1] == len(tracernames):
                 setattr(masked_orbit, attr, value[..., keep_mask])
             else:
                 setattr(masked_orbit, attr, value)
