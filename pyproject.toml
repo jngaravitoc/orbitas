@@ -43,8 +43,14 @@ Issues = "https://github.com/jngaravitoc/orbitas/issues"
 
 [project.optional-dependencies]
 
+dev = ["pytest", "flake8"]
 extra = [
     "galpy",
     "gala>=1.10.0"
 ]
+all = [
+    "galpy",
+    "gala>=1.10.0",
+    "pytest",
+    "flake8"]
 
